@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CelciusTemp/CelciusTemp.vcxproj" Id="f14c57ad-f683-48fe-8d93-a9726fe0c5b1" />
+</Solution>
